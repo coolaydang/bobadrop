@@ -1,0 +1,41 @@
+h1.title {
+    color: #000000;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 500%;
+}
+h2 {
+    text-align: center;
+}
+
+body {
+    background-color: #a46f6f;
+}
+
+img.gooby {
+    width: 250px;
+    height: 250px;
+    padding: auto;
+    padding-top: 5%;
+    translate: translateX(100%);
+}
+
+img.gooby:hover {
+    animation: jump 1s ease-in infinite;
+    cursor: pointer;
+}
+
+@keyframes jump {
+    0% {
+        transform: translateY(-25%)
+    }
+    25% {
+        transform: translateY(-50%)
+    }
+    75% {
+        transform: translateY(-25%)
+    }
+    100% {
+        transform: translateY(0%)
+    }
+}
